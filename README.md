@@ -2,6 +2,8 @@
 
 I build Windows apps, web platforms and local-AI systems, and I check them carefully before they ship. I'm the founder of **[JE Horizon](https://jehorizon.com)** (J.E Herizon LLC), hold CompTIA Security+, Network+ and A+, and served in the U.S. Army National Guard.
 
+**Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
+
 **Main product account:** [github.com/thron-j](https://github.com/thron-j) · **Portfolio:** [jarvist0254.github.io](https://jarvist0254.github.io) · **Company:** [jehorizon.com](https://jehorizon.com) · **Models:** [huggingface.co/tjarvis91](https://huggingface.co/tjarvis91) · **Social platform:** [bsideme.com](https://bsideme.com)
 
 ### Shipped
@@ -60,3 +62,7 @@ Original profile prose is licensed under [CC BY 4.0](https://creativecommons.org
   url = {https://github.com/jarvist0254/jarvist0254}
 }
 ```
+
+Questions or feedback? [Join the JE Horizon Discord][je-horizon-discord].
+
+[je-horizon-discord]: https://discord.gg/PtuHZDv5ju
