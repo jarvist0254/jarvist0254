@@ -6,12 +6,17 @@ I build Windows apps, web platforms and local-AI systems, and I check them caref
 
 **Main product account:** [github.com/thron-j](https://github.com/thron-j) · **Portfolio:** [jarvist0254.github.io](https://jarvist0254.github.io) · **Company:** [jehorizon.com](https://jehorizon.com) · **Models:** [huggingface.co/tjarvis91](https://huggingface.co/tjarvis91) · **Social platform:** [bsideme.com](https://bsideme.com)
 
+### [Pool Forge](https://jehorizon.com/poolforge/)
+
+Our flagship Windows 11 app splits one local AI model across NVIDIA cards in the same PC. In the demo, an RTX 5070 Ti and an RTX 5050 run Qwen3-32B together. Each card still has its own memory limit. [Check the hardware requirements](https://jehorizon.com/poolforge/#requirements) or [read the illustrated guide](https://jehorizon.com/help/poolforge/how-to-use/). Microsoft Store certification is pending.
+
 ### Shipped
 
-Eight Windows apps are published on Microsoft Store under J.E Herizon LLC.
+The US Microsoft Store catalog listed nine Windows apps under J.E Herizon LLC on December 13, 2026.
 
 | App | What it does | Built with |
 |---|---|---|
+| [Qovaryx](https://apps.microsoft.com/detail/9PM4GV91FGFC) | ETF portfolio rebalancing and Market Heat for Windows | Python, aiohttp, Electron, SQLite |
 | [OmniHorizon AI CRM](https://apps.microsoft.com/detail/9NJSG0QJ7WCF) | Offline-first CRM: customers, inventory, quotes to invoices, phone barcode scanning | Python, SQLite, Ed25519 licensing |
 | [ContractorDesk (Line)](https://apps.microsoft.com/detail/9NZQV4GSJTJH) | Back office for trade contractors, with a hosted [web desk](https://line.jehorizon.com/) | Next.js, Postgres, Fly.io, MSIX |
 | [CutoverCheck](https://apps.microsoft.com/detail/9MWGM28H0KZC) | Read-only PC-migration check that proves copied files match by SHA-256 | C#, .NET, WinUI |
@@ -23,7 +28,7 @@ Eight Windows apps are published on Microsoft Store under J.E Herizon LLC.
 
 **Live on the web:** [jehorizon.com](https://jehorizon.com) (Cloudflare Pages and Workers) and [BsideMe](https://bsideme.com), a profile, business-page and community platform built with FastAPI, React, Postgres and Fly.io.
 
-**In development:** [Qovaryx](https://jehorizon.com/qovaryx/) is a Windows trading desk with five broker integrations (Tradier, Alpaca, Interactive Brokers, Schwab, TradeStation), a persisted risk gate and independent safety reviews. [Herizon Linux](https://jehorizon.com/herizon-linux/) is a Debian 13 desktop with a CPU-local AI controller you can switch off.
+**Development candidate:** [Herizon Linux](https://jehorizon.com/herizon-linux/) is a Debian 13 desktop with a CPU-local AI controller you can switch off.
 
 ### Bleeding Edge
 
