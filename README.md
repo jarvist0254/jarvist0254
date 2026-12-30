@@ -6,7 +6,7 @@ I maintain **[Herizon Linux](https://github.com/jarvist0254/herizon-linux)** and
 
 On a laptop with no internet connection, you can search your files, ask a question about the manual or review a suggested terminal command before running it. The assistant works on a CPU. You can turn it off, too.
 
-I maintain the desktop integration, packaging and build tools. We’re training a model for the built-in assistant and testing it on the hardware people already own. One recent [build fix](https://github.com/jarvist0254/herizon-linux/commit/63fe8ae05c30956f409d5496834dce45d1779d0e) preserves Debian file permissions when the source tree lives on a Windows drive.
+I maintain the desktop integration, packaging and build tools. We’re training a model for the built-in assistant and testing it on the hardware people already own. One recent [build fix](https://github.com/jarvist0254/herizon-linux/commit/cf850bbc622201304f2f8618295da1ae0a98eeb6) preserves Debian file permissions when the source tree lives on a Windows drive.
 
 **[Try RC3](https://jehorizon.com/herizon-linux/download/)** · [Read the release notes](https://jehorizon.com/herizon-linux/release-notes/) · [Browse the source](https://github.com/jarvist0254/herizon-linux) · [Use the manual](https://jehorizon.com/herizon-linux/manual/)
 
