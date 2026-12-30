@@ -6,7 +6,7 @@
 **Systems Engineer · Local-AI & Multi-GPU Compute · Sovereign Linux · Cybersecurity (`Security+` · `Network+` · `A+`)**
 
 [![JE Horizon](https://img.shields.io/badge/JE_Horizon-jehorizon.com-0ea5e9?style=for-the-badge)](https://jehorizon.com)
-[![Pool Forge](https://img.shields.io/badge/Pool_Forge-Multi--GPU_VRAM_Pooling-10b981?style=for-the-badge&logo=nvidia&logoColor=white)](https://jehorizon.com/poolforge/)
+[![Pool Forge Store](https://img.shields.io/badge/🪟_Pool_Forge-Open_in_Microsoft_Store-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9PD4M5KH2TQC?launch=true&mode=full)
 [![Herizon Linux](https://img.shields.io/badge/Herizon_Linux-Debian_13_Offline_AI-0f172a?style=for-the-badge&logo=debian&logoColor=white)](https://github.com/jarvist0254/herizon-linux)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-30%2B_Models_%26_Specs-f59e0b?style=for-the-badge)](https://huggingface.co/tjarvis91)
 [![Portfolio](https://img.shields.io/badge/Portfolio-jarvist0254.github.io-6366f1?style=for-the-badge)](https://jarvist0254.github.io)
@@ -16,13 +16,13 @@
 
 ---
 
-### 🗂️ Public Repository Directory (`@jarvist0254`)
+### 🗂️ Public Repository & Microsoft Store Directory (`@jarvist0254`)
 
-| Category | Public Repositories |
+| Category | Public Repositories & Direct Microsoft Store App Launchers |
 |---|---|
-| **🔥 Multi-GPU VRAM Pooling & Compute** | [**`poolforge`**](https://github.com/jarvist0254/poolforge) *(Patent Pending — Pool uneven NVIDIA GPUs on Windows 11 for larger local LLMs)* · [**`pyre-gpu`**](https://github.com/jarvist0254/pyre-gpu) *(CPU/CUDA script supervisor)* · [**`the-harness`**](https://github.com/jarvist0254/the-harness) *(4-bay GPU chassis CAD & J-Link host-staged DMA)* |
+| **🔥 Multi-GPU VRAM Pooling & Compute** | [**`poolforge`**](https://github.com/jarvist0254/poolforge) ([🪟 Open in Store](https://apps.microsoft.com/detail/9PD4M5KH2TQC?launch=true&mode=full) — *Patent Pending: Pool uneven NVIDIA GPUs on Windows 11*) · [**`pyre-gpu`**](https://github.com/jarvist0254/pyre-gpu) ([🪟 Open in Store](https://apps.microsoft.com/detail/9MZPG0LSZS31?launch=true&mode=full)) · [**`the-harness`**](https://github.com/jarvist0254/the-harness) (*Patent Pending J-Link architecture & 4-bay GPU chassis CAD*) |
 | **🐧 Sovereign Linux OS** | [**`herizon-linux`**](https://github.com/jarvist0254/herizon-linux) *(Open-source Debian 13 desktop with toggleable CPU-local offline AI, Shift+Tab terminal assistant & GPG-verified ISOs)* |
-| **🪟 Microsoft Store Windows Suite** | [**`omnihorizon-crm`**](https://github.com/jarvist0254/omnihorizon-crm) · [**`contractordesk`**](https://github.com/jarvist0254/contractordesk) · [**`cutovercheck`**](https://github.com/jarvist0254/cutovercheck) · [**`revlatch`**](https://github.com/jarvist0254/revlatch) · [**`scopestamp`**](https://github.com/jarvist0254/scopestamp) · [**`fileperch`**](https://github.com/jarvist0254/fileperch) · [**`wittlet`**](https://github.com/jarvist0254/wittlet) |
+| **🪟 Microsoft Store Windows Suite** | [**Qovaryx**](https://jehorizon.com/qovaryx/) ([🪟 Open in Store](https://apps.microsoft.com/detail/9PM4GV91FGFC?launch=true&mode=full)) · [**`omnihorizon-crm`**](https://github.com/jarvist0254/omnihorizon-crm) ([🪟 Open in Store](https://apps.microsoft.com/detail/9NJSG0QJ7WCF?launch=true&mode=full)) · [**`contractordesk`**](https://github.com/jarvist0254/contractordesk) ([🪟 Open in Store](https://apps.microsoft.com/detail/9NZQV4GSJTJH?launch=true&mode=full)) · [**`cutovercheck`**](https://github.com/jarvist0254/cutovercheck) ([🪟 Open in Store](https://apps.microsoft.com/detail/9MWGM28H0KZC?launch=true&mode=full)) · [**`revlatch`**](https://github.com/jarvist0254/revlatch) ([🪟 Open in Store](https://apps.microsoft.com/detail/9MTLXPDK0LLR?launch=true&mode=full)) · [**`scopestamp`**](https://github.com/jarvist0254/scopestamp) ([🪟 Open in Store](https://apps.microsoft.com/detail/9NGKPNG4KC03?launch=true&mode=full)) · [**`fileperch`**](https://github.com/jarvist0254/fileperch) ([🪟 Open in Store](https://apps.microsoft.com/detail/9NQXV7HD0MMX?launch=true&mode=full)) · [**`wittlet`**](https://github.com/jarvist0254/wittlet) ([🪟 Open in Store](https://apps.microsoft.com/detail/9PD8F625136L?launch=true&mode=full)) |
 | **🧬 Local-AI Research & Security** | [**`research`**](https://github.com/jarvist0254/research) *(Crystallization, JEH-SCOPE, LAMQ, Elastic Intelligence, Q-RAG)* · [**`ftcc-professional-portfolio`**](https://github.com/jarvist0254/ftcc-professional-portfolio) · [**`jarvist0254.github.io`**](https://github.com/jarvist0254/jarvist0254.github.io) · [**`awesome-local-ai`**](https://github.com/jarvist0254/awesome-local-ai) · [**`curated-local-ai`**](https://github.com/jarvist0254/curated-local-ai) |
 
 ---
