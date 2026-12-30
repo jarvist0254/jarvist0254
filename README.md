@@ -14,7 +14,7 @@ I maintain the desktop integration, packaging and build tools. We’re training 
 
 **Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
 
-**Main product account:** [github.com/thron-j](https://github.com/thron-j) · **Portfolio:** [jarvist0254.github.io](https://jarvist0254.github.io) · **Company:** [jehorizon.com](https://jehorizon.com) · **Models:** [huggingface.co/tjarvis91](https://huggingface.co/tjarvis91) · **Social platform:** [bsideme.com](https://bsideme.com)
+**Research devlog account:** [github.com/thron-j](https://github.com/thron-j) · **Portfolio:** [jarvist0254.github.io](https://jarvist0254.github.io) · **Company:** [jehorizon.com](https://jehorizon.com) · **Models:** [huggingface.co/tjarvis91](https://huggingface.co/tjarvis91) · **Social platform:** [bsideme.com](https://bsideme.com)
 
 ### [Pool Forge](https://jehorizon.com/poolforge/) · Windows 11
 
@@ -42,7 +42,7 @@ Pool Forge runs one local model across multiple NVIDIA graphics cards, even when
 
 I test models on local hardware and publish the results and limitations.
 
-- **Crystallization.** This is my training-data technique. It condenses repeated patterns into a few weighted "crystal" rows that the model learns first, before the noisy replay data, and keeps them only if a held-out evaluation gate passes. The first shard compressed its source 24.3× into 4,602 rows.
+- **Crystallization.** This is my training-data technique. It condenses repeated patterns into a few weighted "crystal" rows that the model learns first, before the noisy replay data, and keeps them only if a held-out evaluation gate passes. The first shard compressed its source 24.3× into 4,602 rows. [First published 19 May 2026](https://github.com/thron-j/qovaryx-ai-research/blob/3fdbe7137db30287fb09c1ba99d9c9247f70adcf/research/legacy_brain_crystallization.md); the [current paper](https://jehorizon.com/research/legacy-brain-crystallization/) has the method and measurements.
 - **[Compact models](https://huggingface.co/tjarvis91).** Base models from 50M to 3B parameters on a custom decoder and tokenizer, plus ten 50M task specialists.
 - **Replay harness.** Paired historical replay with preregistered, hash-sealed hypotheses. It reports negative results plainly: nothing tested cleared the bar for real money.
 - **Engineering factory.** Separate AI lanes handle spec, implementation, independent review and escalation. No lane reviews its own work.
@@ -50,7 +50,7 @@ I test models on local hardware and publish the results and limitations.
 
 ### Open source
 
-[haven-blue-suite](https://github.com/thron-j/haven-blue-suite) (defensive platform prototype) · [omega-agent](https://github.com/thron-j/omega-agent) (endpoint agent prototype) · [purple-suite-recon](https://github.com/thron-j/purple-suite-recon) (recon for authorized testing) · [rtx-vision-pipeline](https://github.com/thron-j/rtx-vision-pipeline) (GPU image enhancement) · [autonomous-ai-team](https://github.com/thron-j/autonomous-ai-team) (early multi-agent prototype)
+[herizon-linux](https://github.com/jarvist0254/herizon-linux) (Debian 13 distribution with offline AI, MIT) · [research](https://github.com/jarvist0254/research) (papers, citations and checkable scores) · [the-harness](https://github.com/jarvist0254/the-harness) (4-bay GPU chassis CAD and compute-fabric notes, Apache-2.0)
 
 ### Stack
 
