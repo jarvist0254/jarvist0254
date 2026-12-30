@@ -1,3 +1,33 @@
+<!-- jeh-hero -->
+<div align="center">
+
+# Thomas D. Jarvis · JE Horizon LLC
+
+**Systems Engineer · Local-AI & Multi-GPU Compute · Sovereign Linux · Cybersecurity (`Security+` · `Network+` · `A+`)**
+
+[![JE Horizon](https://img.shields.io/badge/JE_Horizon-jehorizon.com-0ea5e9?style=for-the-badge)](https://jehorizon.com)
+[![Pool Forge](https://img.shields.io/badge/Pool_Forge-Multi--GPU_VRAM_Pooling-10b981?style=for-the-badge&logo=nvidia&logoColor=white)](https://jehorizon.com/poolforge/)
+[![Herizon Linux](https://img.shields.io/badge/Herizon_Linux-Debian_13_Offline_AI-0f172a?style=for-the-badge&logo=debian&logoColor=white)](https://github.com/jarvist0254/herizon-linux)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-30%2B_Models_%26_Specs-f59e0b?style=for-the-badge)](https://huggingface.co/tjarvis91)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jarvist0254.github.io-6366f1?style=for-the-badge)](https://jarvist0254.github.io)
+[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PtuHZDv5ju)
+
+</div>
+
+---
+
+### 🗂️ Public Repository Directory (`@jarvist0254`)
+
+| Category | Public Repositories |
+|---|---|
+| **🔥 Multi-GPU VRAM Pooling & Compute** | [**`poolforge`**](https://github.com/jarvist0254/poolforge) *(Patent Pending — Pool uneven NVIDIA GPUs on Windows 11 for larger local LLMs)* · [**`pyre-gpu`**](https://github.com/jarvist0254/pyre-gpu) *(CPU/CUDA script supervisor)* · [**`the-harness`**](https://github.com/jarvist0254/the-harness) *(4-bay GPU chassis CAD & J-Link host-staged DMA)* |
+| **🐧 Sovereign Linux OS** | [**`herizon-linux`**](https://github.com/jarvist0254/herizon-linux) *(Open-source Debian 13 desktop with toggleable CPU-local offline AI, Shift+Tab terminal assistant & GPG-verified ISOs)* |
+| **🪟 Microsoft Store Windows Suite** | [**`omnihorizon-crm`**](https://github.com/jarvist0254/omnihorizon-crm) · [**`contractordesk`**](https://github.com/jarvist0254/contractordesk) · [**`cutovercheck`**](https://github.com/jarvist0254/cutovercheck) · [**`revlatch`**](https://github.com/jarvist0254/revlatch) · [**`scopestamp`**](https://github.com/jarvist0254/scopestamp) · [**`fileperch`**](https://github.com/jarvist0254/fileperch) · [**`wittlet`**](https://github.com/jarvist0254/wittlet) |
+| **🧬 Local-AI Research & Security** | [**`research`**](https://github.com/jarvist0254/research) *(Crystallization, JEH-SCOPE, LAMQ, Elastic Intelligence, Q-RAG)* · [**`ftcc-professional-portfolio`**](https://github.com/jarvist0254/ftcc-professional-portfolio) · [**`jarvist0254.github.io`**](https://github.com/jarvist0254/jarvist0254.github.io) · [**`awesome-local-ai`**](https://github.com/jarvist0254/awesome-local-ai) · [**`curated-local-ai`**](https://github.com/jarvist0254/curated-local-ai) |
+
+---
+<!-- /jeh-hero -->
+
 ## Thomas Jarvis
 
 I maintain **[Herizon Linux](https://github.com/jarvist0254/herizon-linux)** and build Windows software for people who want to run AI on their own computers. I founded [JE Horizon](https://jehorizon.com/about/) in North Carolina, served in the U.S. Army National Guard and hold CompTIA Security+, Network+ and A+.
